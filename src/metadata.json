@@ -1,0 +1,6 @@
+{
+  "name": "JOBLIBELLE",
+  "description": "Multilingual European talent placement and executive recruitment portal connecting DACH and Balkan markets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
