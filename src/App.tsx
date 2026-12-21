@@ -7,7 +7,7 @@ import { CandidatesModule } from './CandidatesModule';
 import { EmployersModule } from './EmployersModule';
 import { JobsModule } from './JobsModule';
 import { VaultModule } from './VaultModule';
-import { usePortalStore } from './usePortalStore';
+import { usePortalStore } from './store/usePortalStore';
 import type { ActiveView, Lang } from './types';
 
 const LANG_STORAGE_KEY = 'joblibelle_lang_v1';
