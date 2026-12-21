@@ -1,12 +1,12 @@
 import { useCallback, useEffect, useState } from 'react';
-import { CrestHeader } from './components/CrestHeader';
-import { DekyControlModal } from './components/DekyControlModal';
-import { LuxuryHome } from './components/LuxuryHome';
-import { MitroxPortalModal } from './components/MitroxPortalModal';
-import { CandidatesModule } from './components/modules/CandidatesModule';
-import { EmployersModule } from './components/modules/EmployersModule';
-import { JobsModule } from './components/modules/JobsModule';
-import { VaultModule } from './components/modules/VaultModule';
+import { CrestHeader } from './CrestHeader';
+import { DekyControlModal } from './DekyControlModal';
+import { LuxuryHome } from './LuxuryHome';
+import { MitroxPortalModal } from './MitroxPortalModal';
+import { CandidatesModule } from './CandidatesModule';
+import { EmployersModule } from './EmployersModule';
+import { JobsModule } from './JobsModule';
+import { VaultModule } from './VaultModule';
 import { usePortalStore } from './store/usePortalStore';
 import type { ActiveView, Lang } from './types';
 
@@ -174,7 +174,8 @@ export default function App() {
           aria-live="polite"
           className="fixed bottom-6 right-6 z-[60] border border-[#C9A45C]/60 bg-[#10131C]/95 px-4 py-2.5 text-xs tracking-[0.06em] text-[#F4DFA8] shadow-2xl"
         >
-          {toast}
+ 
+        {toast}
         </div>
       )}
     </div>
